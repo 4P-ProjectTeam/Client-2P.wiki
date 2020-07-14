@@ -8,6 +8,12 @@
 
 # Stand up meeting
 
+* 10:00 ~ 10:30 
+  * [Week 01](https://github.com/codestates/2P-client/wiki/Week-01)
+  * [Week 02](https://github.com/codestates/2P-client/wiki/Week-02)
+  * [Week 03](https://github.com/codestates/2P-client/wiki/Week-03)
+  * [Week 04](https://github.com/codestates/2P-client/wiki/Week-04)
+
 # Rules
 
 * code rules
