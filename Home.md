@@ -30,6 +30,7 @@
 # Stack
 
 Frontend - React, Typescript, Redux, Axios(+@ React Native)
+
 Backend - Express, Express-session, MySQL, Axios, Socket.io
 
 # Project step
