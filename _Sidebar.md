@@ -3,6 +3,7 @@
 - [Workflow](https://github.com/codestates/2P-client/wiki#workflow)
 - [Schema](https://github.com/codestates/2P-client/wiki#schema)
 - [Stand up meeting](https://github.com/codestates/2P-client/wiki#stand-up-meeting)
+  - [Week 01](https://github.com/codestates/2P-client/wiki/Week-01)
 - [Team rule](https://github.com/codestates/2P-client/wiki#team-rule)
 - [Stack](https://github.com/codestates/2P-client/wiki#stack)
 - [Project step](https://github.com/codestates/2P-client/wiki#project-step)
