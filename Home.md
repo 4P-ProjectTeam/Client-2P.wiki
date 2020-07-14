@@ -1,6 +1,6 @@
 # 이인용
 
-# Service planning
+# Wireframe
 
 # Workflow
 
@@ -29,8 +29,12 @@
   * 주말 코드리뷰 - 16:00 ~ 17:00(토), 19:00 ~ 20:00(일)
 # Stack
 
-
+Frontend - React, Typescript, Redux, Axios(+@ React Native)
+Backend - Express, Express-session, MySQL, Axios, Socket.io
 
 # Project step
+* ## Bare minimum
+* ## Advanced
+* ## Nightmare
 
 #
