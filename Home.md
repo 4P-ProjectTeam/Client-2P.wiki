@@ -2,9 +2,13 @@
 
 # Wireframe
 
+![](https://lh3.googleusercontent.com/pw/ACtC-3efVgMUbhNr1eJLbODo6wtcY-KX3AaxSIwp4IJNfrNI4Twm4LDWe_A39B1WkHQpj7zEZY493WYqBE_jW2J62Zk4RHwxHuVnWtBpMSCsjyN1S9nbVBnol7tbnE-Mg2m2ra9WHK7Pwc6cXNEnXKvBvLlS=w739-h1292-no?authuser=0)
+
 # Workflow
 
 # Schema
+
+![](https://lh3.googleusercontent.com/pw/ACtC-3dMm8riw-H-b8O2StkdAW39aSRg7PL5wWZhizFW8BPsID7_a_00ANC6nGysprvmgLN0gHkYVYn8ovGpyukIl0kIoBxIlriigP9njNd6ZEJF2rMWNRGSxSIPiBA223h1axTr2K0jzzC3rdCnBuWdyeri=w1070-h748-no?authuser=0)
 
 # Stand up meeting
 
