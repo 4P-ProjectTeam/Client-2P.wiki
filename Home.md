@@ -1,4 +1,4 @@
-# 이인용
+# 이인용 :video_game:
 
 # Wireframe
 
@@ -14,9 +14,9 @@
   * [Week 03](https://github.com/codestates/2P-client/wiki/Week-03)
   * [Week 04](https://github.com/codestates/2P-client/wiki/Week-04)
 
-# Rules
+# Rules :closed_book:
 
-* code rules
+* Code rules :orange_book:
   * npm - 6.14.4
   * node - 12.18.2
   * lint - 6.8.0
