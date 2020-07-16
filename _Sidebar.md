@@ -1,6 +1,7 @@
 - [[Home]]
-- [Service planning](https://github.com/codestates/2P-client/wiki#service-planning)
-- [Workflow](https://github.com/codestates/2P-client/wiki#workflow)
+- [Service planning](https://github.com/codestates/2P-client/wiki#%EC%9D%B4%EC%9D%B8%EC%9A%A9-video_game)
+- [Wireframe](https://github.com/codestates/2P-client/wiki#wireframe)
+- [Gameflow](https://github.com/codestates/2P-client/wiki#gameflow)
 - [Schema](https://github.com/codestates/2P-client/wiki#schema)
 - [Stand up meeting](https://github.com/codestates/2P-client/wiki#stand-up-meeting)
   - [Week 01](https://github.com/codestates/2P-client/wiki/Week-01)
