@@ -6,7 +6,7 @@
 
 # Schema
 
-![](https://lh3.googleusercontent.com/pw/ACtC-3dMm8riw-H-b8O2StkdAW39aSRg7PL5wWZhizFW8BPsID7_a_00ANC6nGysprvmgLN0gHkYVYn8ovGpyukIl0kIoBxIlriigP9njNd6ZEJF2rMWNRGSxSIPiBA223h1axTr2K0jzzC3rdCnBuWdyeri=w1070-h748-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3cwMmKlwj9KqxgaCKbEVVBzY6MmPJ38JYBFT6jFV0hnu7qtvu8EddwMIosOz49F80DH9vRFdT8-oWKjlMI-_Av7J3FHzkNJNPTep_u3TeRWy6TalwBV4CN0iPs8c_8mQleyo1eEgfFpdEXk2fBpQ4KA=w790-h547-no?authuser=0)
 
 # Stand up meeting
 
