@@ -1,6 +1,6 @@
 # 이인용 :video_game:
 
-올해를 마지막으로 저무는 Adobe Flash Player를 기리는 미니게임
+
 # Wireframe
 
 ![](https://lh3.googleusercontent.com/pw/ACtC-3efVgMUbhNr1eJLbODo6wtcY-KX3AaxSIwp4IJNfrNI4Twm4LDWe_A39B1WkHQpj7zEZY493WYqBE_jW2J62Zk4RHwxHuVnWtBpMSCsjyN1S9nbVBnol7tbnE-Mg2m2ra9WHK7Pwc6cXNEnXKvBvLlS=w739-h1292-no?authuser=0)
