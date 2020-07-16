@@ -12,7 +12,7 @@
 
 * 두더지 게임
 
-![](https://lh3.googleusercontent.com/pw/ACtC-3dHxQiQZHJvKA_3uYApoLLpdsR1deu_aFw43_6Ove1BDvuYD2Z7A4XBesHNFOx5_FCHT5o-Kn9ULJe9Ryr5wmHjYNCtB_QqoZQN3AC6UT1WMdB7hh58eBCSF8cU6CHMUuc3xcpgv4loVvJvsFtV4-7i=w991-h572-no?authuser=0)
+![](https://lh3.googleusercontent.com/pw/ACtC-3eSzzt0tOWdb6DJtnLi-cbpzNG8CMGEidcoEG030O-uMs7b5CB7GIwkTNjD_3i64j0KAg1qvCm4Zq2fLr9W3zgVk1VdQwsbYdeR8es2PZ1zueNGz81vvvqw9ufOYYmwg-p5OCA4VXil2MZbBW9Hnx37=w1006-h600-no?authuser=0)
 
 # Schema
 
