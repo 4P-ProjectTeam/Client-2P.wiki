@@ -1,5 +1,7 @@
 # 이인용 :video_game:
 
+둘이서 온라인으로 즐기는 미니게임!
+
 
 # Wireframe
 
