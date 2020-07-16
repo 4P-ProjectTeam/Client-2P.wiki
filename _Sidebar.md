@@ -8,6 +8,6 @@
   - [Week 02](https://github.com/codestates/2P-client/wiki/Week-02)
   - [Week 03](https://github.com/codestates/2P-client/wiki/Week-03)
   - [Week 04](https://github.com/codestates/2P-client/wiki/Week-04)
-- [Team rule](https://github.com/codestates/2P-client/wiki#team-rule)
+- [Team rule](https://github.com/codestates/2P-client/wiki#rules-closed_book)
 - [Stack](https://github.com/codestates/2P-client/wiki#stack)
 - [Project step](https://github.com/codestates/2P-client/wiki#project-step)
