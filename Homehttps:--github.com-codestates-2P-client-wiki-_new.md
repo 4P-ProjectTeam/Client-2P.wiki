@@ -2,7 +2,7 @@
 
 둘이서 온라인으로 즐기는 미니게임!
 
-<canvas> + socket.io = 실시간 데이터의 시각화
+`<canvas> + socket.io` = 실시간 데이터의 시각화
 
 # Wireframe
 
