@@ -28,7 +28,7 @@
 
 # Retrospective
 
-* 한 스프린트를 마치고 회고를 기록합니다
+* 한 스프린트를 마칠때마다 회고를 기록합니다
   * [회고 기록](https://github.com/codestates/2P-client/wiki/Retrospective)
 
 # Rules :closed_book:
