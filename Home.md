@@ -34,7 +34,7 @@
   * lint - 6.8.0
   * 변수이름 - camelCase
   * css - BEM
-  * commit - [스프린트이름]위치_작업내용(ADD, FIX, REMOVE, UPDATE ...)
+  * commit - 작업위치_작업내용(ADD, FIX, REMOVE, UPDATE ...)
   * branch - feature/#00(이슈번호)/이슈이름
 * team rules
   * 평일 저녁 코드리뷰 - 21:00 ~ 22:00
