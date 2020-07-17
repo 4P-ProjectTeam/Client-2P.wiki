@@ -36,3 +36,19 @@
   * ...
   
 </details>
+<details>
+<summary>Week1 Stand up Meeting 2020.07.17</summary>
+
+* date : 2020.07.17
+* participants : `최원준, 오원섭, 최필립, 박찬울`
+* sprint : `sprint1`
+* significant
+  * socket - 채팅방 서버와 게임방 서버를 따로
+  * 웹 서버 ( 웹 데이터, 인증, 채팅 )
+  * 로그인 후 데이터( 닉네임, 아바타 )를 받는다
+  * 게임종료시 클라이언트에서 웹서버로 데이터 전송
+  * 마이페이지에서 아바타를 변경요청( PUT 추가 )
+* etc
+  * ...
+  
+</details>
