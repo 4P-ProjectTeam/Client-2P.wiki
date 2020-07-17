@@ -26,6 +26,11 @@
   * [Week 03](https://github.com/codestates/2P-client/wiki/Week-03)
   * [Week 04](https://github.com/codestates/2P-client/wiki/Week-04)
 
+# Retrospective
+
+* 한 스프린트를 마치고 회고를 기록합니다
+  * [회고 기록](https://github.com/codestates/2P-client/wiki/Retrospective)
+
 # Rules :closed_book:
 
 * Code rules :orange_book:
