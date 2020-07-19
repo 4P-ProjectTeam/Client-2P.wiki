@@ -14,7 +14,7 @@
 </details>
 
 <details>
-<summary>Sprint 1 Review / 본명  [템플릿]</summary>
+<summary>Sprint 1 Review / 최필립  [템플릿]</summary>
 
 ## 최필립(최원준)
 * date : 2020.07.19
