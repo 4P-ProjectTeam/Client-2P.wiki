@@ -5,9 +5,9 @@
 * date : 2020.00.00
 * position : `server` or `client`
 
-| 5F Review     | Fact           | Feeling  | Future Action | Feedback |
-| ------------- |----------------|----------|---------------|----------|
-| 내용           |                |          |               |          |  
+| 5F Review     | Fact           | Feeling  | Finding | Future Action | Feedback |
+| ------------- |----------------|----------|---------|---------------|----------|
+| 내용           |                |          |         |               |          |  
 
 
 
