@@ -52,3 +52,24 @@
   * ...
   
 </details>
+<details>
+<summary>Weekend Stand up Meeting 2020.07.18 - 19</summary>
+
+* date : 2020.07.18 - 19
+* participants : `최원준, 오원섭, 최필립, 박찬울`
+* sprint : `sprint1`
+* significant
+  * 서버 회원가입
+  * 패킷 방이름
+  * 방 생성 API요청
+  * 소켓은 채팅구현, 게임구현
+  * 방이름은 중복가능, 방ID생성
+  * 채팅에서 시간은 없음
+  * 로그인 마이페이지
+  * DB수정
+  * 방생성
+  * 방선택창에 새로고침버튼
+* etc
+  * ...
+  
+</details>
