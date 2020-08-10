@@ -109,7 +109,7 @@
 
 </details>
 <details>
-<summary>Sprint 3 Review / 최원준 </summary>
+<summary>Sprint 4 Review / 최원준 </summary>
 
 ## 최원준
 * date : 2020.08.10
