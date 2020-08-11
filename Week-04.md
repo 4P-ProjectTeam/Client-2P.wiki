@@ -70,3 +70,19 @@
   * ...
   
 </details>
+<details>
+<summary>Week4 Stand up Meeting 2020.08.07</summary>
+
+* date : 2020.08.07
+* participants : `최원준, 오원섭, 최필립, 박찬울`
+* sprint : `sprint4`
+* significant
+  * 배포페이지 오류핸들링
+  * client
+    * 
+  * server
+    * 숫자야구 게임결과 웹서버에 보내기
+* etc
+  * ...
+  
+</details>
