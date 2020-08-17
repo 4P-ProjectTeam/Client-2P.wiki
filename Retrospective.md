@@ -155,6 +155,20 @@
 </details>
 
 <details>
+<summary>Sprint 3 Review / 본명  [템플릿]</summary>
+
+## 본명
+* date : 2020.08.02
+* position : `client`
+
+| 5F Review     | Fact           | Feeling  | Finding | Future Action | Feedback |
+| ------------- |----------------|----------|---------|---------------|----------|
+| 내용           |  캔버스를 연습하면서 두더지 게임을 완성하였습니다. 두더지를 정해진 자리에 위치시키고, 클릭 이벤트를 설정하여 비교적 빠르게 구현할 수 있었습니다. 핑퐁게임이 문제였습니다. |  핑퐁게임은 MDN 튜토리얼에 나올정도로 기본적인 게임이지만 소켓에 연결하여 두 클라이언트에서 실행하려니 어려움이 많습니다.   |  클라이언트가 어떤 사이즈의 화면이든지 같은 화면을 보여주는 것은 당연하여 눈에 띄지 않지만 많은 요소에 대해서 신경써야합니다. 시간대비 결과물이 나오지 않아서 다른 게임을 떠올렸습니다. 핑퐁게임에서 겪은 수모가 빛을 발하여 간단하지만 훨씬 재미있는 게임을        |               |          |  
+
+</details>
+
+
+<details>
 <summary>Sprint 4 Review / 최원준 </summary>
 
 ## 최원준
@@ -181,7 +195,7 @@
 </details>
 
 <details>
-<summary>Sprint 1 Review / 최필립 </summary>
+<summary>Sprint 4 Review / 최필립 </summary>
 
 ## 본명
 * date : 2020.08.09
