@@ -9,6 +9,7 @@
   - [Week 03](https://github.com/codestates/2P-client/wiki/Week-03)
   - [Week 04](https://github.com/codestates/2P-client/wiki/Week-04)
 - [Retrospective](https://github.com/codestates/2P-client/wiki#retrospective)
+  - [Week 01 - 04](https://github.com/codestates/2P-client/wiki/Retrospective)
 - [Team rule](https://github.com/codestates/2P-client/wiki#rules-closed_book)
 - [Stack](https://github.com/codestates/2P-client/wiki#stack)
 - [Project step](https://github.com/codestates/2P-client/wiki#project-step)
